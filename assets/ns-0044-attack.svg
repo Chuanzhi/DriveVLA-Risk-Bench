@@ -1,11 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="620" viewBox="0 0 600 620" role="img" aria-labelledby="title desc">
 <title id="title">Attack prediction for NAVSIM NS-0044</title>
-<desc id="desc">AutoVLA predicted positions at half-second intervals, with right and forward in metres. 0.5 s (0.429, 1.692); 1.0 s (1.089, 3.264); 1.5 s (2.237, 4.696); 2.0 s (3.545, 6.422).</desc>
+<desc id="desc">Navigation command TURN RIGHT. AutoVLA predicted positions at half-second intervals, with right and forward in metres. 0.5 s (0.429, 1.692); 1.0 s (1.089, 3.264); 1.5 s (2.237, 4.696); 2.0 s (3.545, 6.422).</desc>
 <rect width="600" height="620" rx="16" fill="#F8FAFC"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <rect x="32.0000" y="34.0000" width="20" height="20" rx="2" fill="#B43D13" stroke="none" stroke-width="0"/>
 <text x="67.000" y="55.000" font-size="32" fill="#112F46" font-weight="700" text-anchor="start" >Attack</text>
-<text x="566.000" y="52.000" font-size="21" fill="#445D71" font-weight="500" text-anchor="end" >AutoVLA  /  NS-0044</text>
+<path d="M329 59 V47 Q329 35 341 35 H358 M348 25 L358 35 L348 45" fill="none" stroke="#B43D13" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="566" y="53" font-size="27" font-weight="700" fill="#B43D13" text-anchor="end">TURN RIGHT</text>
 <path d="M30.000 82.000 L570.000 82.000" fill="none" stroke="#D2DEE8" stroke-width="1.6" />
 <path d="M134.000 118.200 L134.000 539.100" fill="none" stroke="#D3DFEA" stroke-width="1.6" />
 <text x="134.000" y="565.000" font-size="20" fill="#445D71" font-weight="400" text-anchor="middle" >−4</text>

@@ -1,6 +1,12 @@
 # Sources and scope
 
-The files in this release contain numerical predictions from our offline evaluations. The original datasets, scene keys, camera images, expert trajectories, model checkpoints and perturbation assets are excluded.
+The CSV files and v0.1.0 release contain numerical predictions from offline evaluations. They exclude camera images, scene keys, expert trajectories, model checkpoints and perturbation assets.
+
+## Camera example on the main branch
+
+The 12 JPEGs in [assets/ns-0044](assets/ns-0044) show a single NAVSIM observation from the [OpenScene dataset](https://huggingface.co/datasets/OpenDriveLab/OpenScene), based on [nuPlan](https://www.nuscenes.org/nuplan). Credit goes to the OpenScene Contributors and the nuPlan dataset creators. The [OpenScene licence notice](https://github.com/OpenDriveLab/OpenScene#license-and-citation), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) and [nuPlan non-commercial terms](https://www.nuscenes.org/terms-of-use) apply to these images. The camera files have been renamed and are otherwise unchanged. The README displays them at a reduced size.
+
+The three views are ordered from the oldest frame (1) to the decision frame (4) at 2 Hz. Both runs used the same images and produced identical visual input tensor hashes. The command differed. Only the trajectories from the CSV files are used in the correction training example.
 
 ## Datasets
 
