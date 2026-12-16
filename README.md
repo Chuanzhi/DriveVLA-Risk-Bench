@@ -1,5 +1,7 @@
 # SafeDriveVLA-Bench · 3K paired predictions
 
+**[Explore the interactive demo](http://134.175.138.120/index.html?lang=en)** to compare clean and perturbed inputs and trajectories side by side. Switch between seven models and eight perturbations, or watch the closed-loop driving videos.
+
 **v0.1.0 · 3,000 paired predictions · 3 datasets · 5 models · 8 perturbation conditions**
 
 [Download the versioned ZIP](https://github.com/Chuanzhi/SafeDriveVLA-Bench/archive/refs/tags/v0.1.0.zip) · [Sources and attribution](SOURCES.md) · [Verify the data](#verification)
