@@ -14,6 +14,10 @@ This is a collection of examples where a model changed its predicted endpoint. I
 
 Each file contains 125 cases in each of eight conditions, covering three visual transfer conditions (UADA, TMA-Right, EDPA-Drive), text or navigation change, one-frame global delay, three-frame front-camera replay, image–state misalignment and ego-speed change. The condition labels describe the experimental input. In particular, TMA-Right does not certify a rightward output.
 
+## VLA robustness training
+
+Researchers can use these pairs to train a trajectory correction module for vision-language-action (VLA) driving systems. The module takes a perturbed prediction as input and uses the matching clean prediction as a consistency target. End-to-end VLA fine-tuning also requires the corresponding sensor and language inputs, which this release does not include.
+
 ## Data dictionary
 
 * `case_id` is a release-local identifier. `dataset`, `model` and `condition` describe the experiment.
