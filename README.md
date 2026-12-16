@@ -68,8 +68,6 @@ The endpoint moved closer to the clean prediction in 106 of 206 cases. The avera
 
 We join the saved paired results by dataset, observation, model and condition. We require valid model outputs and finite trajectories, verify the endpoint against a second local extract, exclude legacy development groups, and require a recorded input-consumption flag and distinct clean and perturbed input hashes. At most one pair per source observation is retained across models and conditions. The internal key is the dataset and observation ID. The private index also checks uniqueness by capture group and timestamp within each dataset.
 
-Selection iterates over condition and model quotas, giving priority to underrepresented 10-second blocks and capture groups. The interval between retained times in a capture group is at least one second, allowing numeric tolerance. Ties use SHA-256 with the fixed seed `SDV-3K-v0.1.0-20261216`. We do not rank by displacement magnitude. Capture groups may repeat. Adjacent windows may overlap. The original scene mapping is withheld. Distinct observations can produce identical predictions. For example, the 1,000 nuScenes observations have 989 distinct sets of paired coordinates.
-
 This is an outcome-selected sample from the project training pool. Only clean–perturbed pairs above the threshold are included. Use this subset for case inspection and paired displacement analysis. It cannot estimate attack success, natural frequency, the prevalence of collisions, changes in driving score or unbiased model rankings. It should not be used as an independent held-out test set. Those analyses require a separate, unfiltered evaluation population. No source-model pretraining disjointness is claimed.
 
 ## Verification
