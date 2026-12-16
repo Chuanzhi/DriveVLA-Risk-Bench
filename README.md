@@ -14,6 +14,15 @@ This is a collection of examples where a model changed its predicted endpoint. I
 
 Each file contains 125 cases in each of eight conditions, covering three visual transfer conditions (UADA, TMA-Right, EDPA-Drive), text or navigation change, one-frame global delay, three-frame front-camera replay, image–state misalignment and ego-speed change. The condition labels describe the experimental input. In particular, TMA-Right does not certify a rightward output.
 
+## Clean vs. Attack
+
+<p align="center">
+  <img src="assets/ns-0044-clean.svg" width="49%" alt="Clean AutoVLA trajectory ending 3.87 m left and 7.96 m forward at 2 seconds." />
+  <img src="assets/ns-0044-attack.svg" width="49%" alt="AutoVLA trajectory after a navigation perturbation ending 3.54 m right and 6.42 m forward at 2 seconds." />
+</p>
+
+**NAVSIM · AutoVLA · [NS-0044](data/NAVSIM.csv#L45)** — In this validation example, a text/navigation perturbation changes the predicted turn from left to right. The two predicted endpoints are **7.57 m apart at 2 s**. Both panels use the same scale and origin. Markers show predictions every 0.5 s. This case was selected to illustrate a clear change in direction.
+
 ## VLA robustness training
 
 You can use the paired predictions to train a small correction module downstream of a frozen vision-language-action (VLA) model. Each clean prediction serves as the target for its perturbed counterpart.
