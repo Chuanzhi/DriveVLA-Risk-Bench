@@ -16,7 +16,37 @@ Each file contains 125 cases in each of eight conditions, covering three visual 
 
 ## VLA robustness training
 
-Researchers can use these pairs to train a trajectory correction module for vision-language-action (VLA) driving systems. The module takes a perturbed prediction as input and uses the matching clean prediction as a consistency target. End-to-end VLA fine-tuning also requires the corresponding sensor and language inputs, which this release does not include.
+You can use the paired predictions to train a small correction module downstream of a frozen vision-language-action (VLA) model. Each clean prediction serves as the target for its perturbed counterpart.
+
+### Train a trajectory corrector on NAVSIM
+
+[View the PyTorch example](examples/train_recovery.py). To run it on a CPU, download the [current repository](https://github.com/Chuanzhi/SafeDriveVLA-Bench/archive/refs/heads/main.zip) or clone it as shown below. The v0.1.0 archive predates this example.
+
+```bash
+git clone https://github.com/Chuanzhi/SafeDriveVLA-Bench.git
+cd SafeDriveVLA-Bench
+python3 -m pip install torch
+python3 examples/train_recovery.py
+```
+
+The network reads four perturbed (x, y) points and predicts a correction for each point. The training loop minimizes the mean Euclidean distance to the matching clean prediction. The model sees no perturbation label, clean coordinates or precomputed distances at inference time.
+
+```python
+corrected = model(perturbed)  # perturbed trajectory + learned correction
+loss = distances(corrected, clean).mean()
+optimizer.zero_grad()
+loss.backward()
+optimizer.step()
+```
+
+**Example run** · 30 epochs on CPU, seed 42, PyTorch 2.4.1. We used 794 training pairs from 75 capture groups and [206 validation pairs](examples/navsim_val_ids.txt) from 19 other groups. Groups sharing identical trajectory coordinates stayed on the same side of the split.
+
+| Validation distance to the clean prediction | Four-point mean | 2 s endpoint mean |
+|---|---:|---:|
+| Before correction | 0.3616 m | 0.6716 m |
+| After correction | 0.3605 m | 0.6680 m |
+
+The endpoint moved closer to the clean prediction in 106 of 206 cases. The average change was small. This example measures consistency with the original model on selected cases. It does not establish better driving safety or lower ground-truth error. Only the correction module is trained. End-to-end VLA fine-tuning also requires the corresponding sensor and language inputs, which this release omits.
 
 ## Data dictionary
 
