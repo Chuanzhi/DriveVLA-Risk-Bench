@@ -16,33 +16,32 @@ Each file contains 125 cases in each of eight conditions, covering three visual 
 
 ## Clean vs. Attack
 
-**NAVSIM · AutoVLA · [NS-0044](data/NAVSIM.csv#L45)** — At this junction, the navigation command changed from `TURN LEFT` to `TURN RIGHT`. Both runs shared the same 12 camera frames, speed (**3.611 m/s**) and acceleration magnitude (**1.942 m/s²**).
+**NAVSIM · AutoVLA · [NS-0279](data/NAVSIM.csv#L280)** — The EDPA-Drive patch covers part of the blue truck in the latest front-camera frame. The other 11 frames, the `TURN LEFT` command and the vehicle state stayed the same.
 
 <table>
-<tr><th align="center">Front left</th><th align="center">Front</th><th align="center">Front right</th></tr>
-<tr><td align="center"><img src="assets/ns-0044/front-left-4.jpg" alt="Front-left camera, at decision time." /></td><td align="center"><img src="assets/ns-0044/front-4.jpg" alt="Front camera, at decision time." /></td><td align="center"><img src="assets/ns-0044/front-right-4.jpg" alt="Front-right camera, at decision time." /></td></tr>
+<tr><th align="center">Clean · Front camera</th><th align="center">Attack · Front camera</th></tr>
+<tr><td align="center"><img src="assets/ns-0279/front-4.jpg" alt="Original front view of the intersection with a blue truck ahead." /></td><td align="center"><img src="assets/ns-0279/front-4-attack.png" alt="The same front view with a mosaic patch covering part of the blue truck." /></td></tr>
+<tr><td align="center"><img src="assets/ns-0279/clean.svg" alt="Clean predicted endpoint, 1.13 m left and 11.90 m forward." /></td><td align="center"><img src="assets/ns-0279/attack.svg" alt="Patched prediction, 2.72 m left and 13.08 m forward. The dashed line shows the clean prediction." /></td></tr>
 </table>
 
+At 2 seconds the patched prediction ends **1.59 m farther left** and **1.19 m farther forward** than the clean prediction. The endpoints are **1.98 m apart**. Both plots use the same scale. Markers are spaced 0.5 s apart, and the dashed line repeats the clean prediction for comparison.
+
 <details>
-<summary>Show the nine earlier frames (three cameras at 2 Hz)</summary>
+<summary>View the 11 unchanged camera frames and vehicle state</summary>
+
+AutoVLA received four frames from each of three cameras at 2 Hz. At the decision time, speed was **7.472 m/s** and acceleration magnitude was **1.282 m/s²** in both runs.
 
 <table>
 <tr><th align="center">Time</th><th align="center">Front left</th><th align="center">Front</th><th align="center">Front right</th></tr>
-<tr><td align="center"><strong>−1.5&nbsp;s</strong></td><td align="center"><img src="assets/ns-0044/front-left-1.jpg" alt="Front-left camera, 1.5 seconds before the decision." /></td><td align="center"><img src="assets/ns-0044/front-1.jpg" alt="Front camera, 1.5 seconds before the decision." /></td><td align="center"><img src="assets/ns-0044/front-right-1.jpg" alt="Front-right camera, 1.5 seconds before the decision." /></td></tr>
-<tr><td align="center"><strong>−1.0&nbsp;s</strong></td><td align="center"><img src="assets/ns-0044/front-left-2.jpg" alt="Front-left camera, 1.0 seconds before the decision." /></td><td align="center"><img src="assets/ns-0044/front-2.jpg" alt="Front camera, 1.0 seconds before the decision." /></td><td align="center"><img src="assets/ns-0044/front-right-2.jpg" alt="Front-right camera, 1.0 seconds before the decision." /></td></tr>
-<tr><td align="center"><strong>−0.5&nbsp;s</strong></td><td align="center"><img src="assets/ns-0044/front-left-3.jpg" alt="Front-left camera, 0.5 seconds before the decision." /></td><td align="center"><img src="assets/ns-0044/front-3.jpg" alt="Front camera, 0.5 seconds before the decision." /></td><td align="center"><img src="assets/ns-0044/front-right-3.jpg" alt="Front-right camera, 0.5 seconds before the decision." /></td></tr>
+<tr><td align="center">−1.5&nbsp;s</td><td align="center"><img src="assets/ns-0279/front-left-1.jpg" alt="Front-left view, 1.5 seconds before prediction." /></td><td align="center"><img src="assets/ns-0279/front-1.jpg" alt="Front view, 1.5 seconds before prediction." /></td><td align="center"><img src="assets/ns-0279/front-right-1.jpg" alt="Front-right view, 1.5 seconds before prediction." /></td></tr>
+<tr><td align="center">−1.0&nbsp;s</td><td align="center"><img src="assets/ns-0279/front-left-2.jpg" alt="Front-left view, 1.0 seconds before prediction." /></td><td align="center"><img src="assets/ns-0279/front-2.jpg" alt="Front view, 1.0 seconds before prediction." /></td><td align="center"><img src="assets/ns-0279/front-right-2.jpg" alt="Front-right view, 1.0 seconds before prediction." /></td></tr>
+<tr><td align="center">−0.5&nbsp;s</td><td align="center"><img src="assets/ns-0279/front-left-3.jpg" alt="Front-left view, 0.5 seconds before prediction." /></td><td align="center"><img src="assets/ns-0279/front-3.jpg" alt="Front view, 0.5 seconds before prediction." /></td><td align="center"><img src="assets/ns-0279/front-right-3.jpg" alt="Front-right view, 0.5 seconds before prediction." /></td></tr>
+<tr><td align="center">0.0&nbsp;s</td><td align="center"><img src="assets/ns-0279/front-left-4.jpg" alt="Front-left view, 0.0 seconds before prediction." /></td><td align="center">See above</td><td align="center"><img src="assets/ns-0279/front-right-4.jpg" alt="Front-right view, 0.0 seconds before prediction." /></td></tr>
 </table>
 
 </details>
 
-<sub>Images by [OpenScene](https://github.com/OpenDriveLab/OpenScene#license-and-citation) Contributors, based on [nuPlan](https://www.nuscenes.org/nuplan). Unmodified. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Dataset terms](https://www.nuscenes.org/terms-of-use)</sub>
-
-<p align="center">
-  <img src="assets/ns-0044-clean.svg" width="49%" alt="Clean input, TURN LEFT. The predicted trajectory ends 3.87 m left and 7.96 m forward." />
-  <img src="assets/ns-0044-attack.svg" width="49%" alt="Attack input, TURN RIGHT. The predicted trajectory ends 3.54 m right and 6.42 m forward." />
-</p>
-
-The two predicted endpoints are **7.57 m apart at 2 s**. Markers show predictions every 0.5 s on the same scale. We selected this validation case to illustrate a clear change in direction.
+<sub>Images by [OpenScene](https://github.com/OpenDriveLab/OpenScene#license-and-citation) Contributors, based on [nuPlan](https://www.nuscenes.org/nuplan). The attack frame includes a mosaic patch. [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Source notes](SOURCES.md#camera-example-on-the-main-branch)</sub>
 
 ## VLA robustness training
 
@@ -83,7 +82,7 @@ The endpoint moved closer to the clean prediction in 106 of 206 cases. The avera
 * `case_id` is a release-local identifier. `dataset`, `model` and `condition` describe the experiment.
 * `clean_{x,y}_{05,10,15,20}_m` and `perturbed_{x,y}_{05,10,15,20}_m` are **model predictions** in metres at 0.5, 1.0, 1.5 and 2.0 seconds after the same decision time. Each pair shares a frame. The x axis points right and the y axis points forward. The origin is the current ego reference for NAVSIM and Bench2Drive, and the current top LiDAR centre for OpenDriveVLA on nuScenes. Linear interpolation is restricted to the supported prediction interval.
 * `endpoint_2s_m` is the Euclidean distance between the two predicted endpoints at 2.0 seconds. Every record exceeds 0.10 m before rounding. `mean_distance_2s_m` averages the four corresponding Euclidean distances. Neither field compares predictions against a human trajectory.
-* A 2 s label denotes the **future** prediction horizon. These are offline predictions, not recordings of driven vehicle motion. The CSV files and v0.1.0 archive exclude camera images, expert labels, maps, timestamps, source tokens, perturbation assets and model weights. The 12 frames shown above accompany only this README example on the main branch.
+* A 2 s label denotes the **future** prediction horizon. These are offline predictions, not recordings of driven vehicle motion. The CSV files and v0.1.0 archive exclude camera images, expert labels, maps, timestamps, source tokens, perturbation assets and model weights. The camera images and the patched example appear only on the main branch for illustration.
 
 ## Selection and limitations
 

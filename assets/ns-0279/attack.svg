@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="616" viewBox="0 0 600 616" role="img" aria-labelledby="title description">
+<title id="title">AutoVLA Attack prediction for NS-0279</title>
+<desc id="description">Lateral and forward positions in metres. 0.5 s (-0.063, 3.502); 1.0 s (-0.433, 6.824); 1.5 s (-1.283, 10.056); 2.0 s (-2.720, 13.083).</desc>
+<rect width="600" height="616" rx="16" fill="#F7FAFD"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="30.0000" y="30.0000" width="20" height="20" rx="2" fill="#B53E12" stroke="none" stroke-width="0"/>
+<text x="64.000" y="51.000" font-size="32" fill="#112E46" font-weight="700" text-anchor="start" >Attack</text>
+<text x="565.000" y="48.000" font-size="23" fill="#B53E12" font-weight="600" text-anchor="end" >EDPA-Drive patch</text>
+<path d="M28.000 78.000 L572.000 78.000" stroke="#D3DFEA" stroke-width="1.6" />
+<path d="M148.000 97.600 L148.000 534.050" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="148.000" y="561.000" font-size="21" fill="#425C71" font-weight="400" text-anchor="middle" >−6</text>
+<path d="M235.000 97.600 L235.000 534.050" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="235.000" y="561.000" font-size="21" fill="#425C71" font-weight="400" text-anchor="middle" >−3</text>
+<path d="M322.000 97.600 L322.000 534.050" stroke="#95AABE" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="322.000" y="561.000" font-size="21" fill="#425C71" font-weight="400" text-anchor="middle" >0</text>
+<path d="M409.000 97.600 L409.000 534.050" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="409.000" y="561.000" font-size="21" fill="#425C71" font-weight="400" text-anchor="middle" >3</text>
+<path d="M496.000 97.600 L496.000 534.050" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="496.000" y="561.000" font-size="21" fill="#425C71" font-weight="400" text-anchor="middle" >6</text>
+<path d="M84.200 521.000 L559.800 521.000" stroke="#95AABE" stroke-width="2" />
+<text x="68.000" y="528.000" font-size="20" fill="#425C71" font-weight="400" text-anchor="end" >0</text>
+<path d="M84.200 463.000 L559.800 463.000" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="68.000" y="470.000" font-size="20" fill="#425C71" font-weight="400" text-anchor="end" >2</text>
+<path d="M84.200 405.000 L559.800 405.000" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="68.000" y="412.000" font-size="20" fill="#425C71" font-weight="400" text-anchor="end" >4</text>
+<path d="M84.200 347.000 L559.800 347.000" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="68.000" y="354.000" font-size="20" fill="#425C71" font-weight="400" text-anchor="end" >6</text>
+<path d="M84.200 289.000 L559.800 289.000" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="68.000" y="296.000" font-size="20" fill="#425C71" font-weight="400" text-anchor="end" >8</text>
+<path d="M84.200 231.000 L559.800 231.000" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="68.000" y="238.000" font-size="20" fill="#425C71" font-weight="400" text-anchor="end" >10</text>
+<path d="M84.200 173.000 L559.800 173.000" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="68.000" y="180.000" font-size="20" fill="#425C71" font-weight="400" text-anchor="end" >12</text>
+<path d="M84.200 115.000 L559.800 115.000" stroke="#D5E0EA" stroke-width="1.5" />
+<text x="68.000" y="122.000" font-size="20" fill="#425C71" font-weight="400" text-anchor="end" >14</text>
+<text x="0.000" y="0.000" font-size="23" fill="#425C71" font-weight="500" text-anchor="middle" transform="translate(27,312) rotate(-90)">Forward (m)</text>
+<text x="322.000" y="599.000" font-size="23" fill="#425C71" font-weight="500" text-anchor="middle" >Lateral (m)</text>
+<polyline points="322.0000,521.0000 321.9603,423.3659 321.6610,332.7099 310.5590,249.3842 289.1670,175.9842" fill="none" stroke="#456C97" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+<circle cx="289.1670" cy="175.9842" r="7.5" fill="white" stroke="#456C97" stroke-width="3.3"/>
+<text x="307.167" y="182.984" font-size="21" fill="#375D82" font-weight="500" text-anchor="start" stroke="#F7FAFD" stroke-width="5" paint-order="stroke">Clean</text>
+<polyline points="322.0000,521.0000 320.1642,419.4283 309.4291,323.1133 284.7986,229.3842 243.1076,141.5996" fill="none" stroke="#B53E12" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="312.1642" y="411.4283" width="16" height="16" rx="2" fill="#B53E12" stroke="white" stroke-width="3"/>
+<text x="301.164" y="426.428" font-size="21" fill="#B53E12" font-weight="700" text-anchor="end" stroke="#F7FAFD" stroke-width="6" paint-order="stroke">0.5 s</text>
+<rect x="301.4291" y="315.1133" width="16" height="16" rx="2" fill="#B53E12" stroke="white" stroke-width="3"/>
+<text x="290.429" y="330.113" font-size="21" fill="#B53E12" font-weight="700" text-anchor="end" stroke="#F7FAFD" stroke-width="6" paint-order="stroke">1.0 s</text>
+<rect x="276.7986" y="221.3842" width="16" height="16" rx="2" fill="#B53E12" stroke="white" stroke-width="3"/>
+<text x="265.799" y="236.384" font-size="21" fill="#B53E12" font-weight="700" text-anchor="end" stroke="#F7FAFD" stroke-width="6" paint-order="stroke">1.5 s</text>
+<rect x="225.1076" y="123.5996" width="36" height="36" rx="2" fill="#FFE8D8" stroke="none" stroke-width="0"/>
+<rect x="232.1076" y="130.5996" width="22" height="22" rx="2" fill="#B53E12" stroke="white" stroke-width="3"/>
+<rect x="269.108" y="118.600" width="238" height="43" rx="8" fill="#FFE8D8"/>
+<text x="388.108" y="147.600" font-size="21" fill="#B53E12" font-weight="700" text-anchor="middle" >2.0 s  (−2.72, 13.08)</text>
+<path d="M322 504 l12 30 -12 -5 -12 5 Z" fill="#112E46" stroke="white" stroke-width="2.4" stroke-linejoin="round"/></g></svg>

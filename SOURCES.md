@@ -4,9 +4,9 @@ The CSV files and v0.1.0 release contain numerical predictions from offline eval
 
 ## Camera example on the main branch
 
-The 12 JPEGs in [assets/ns-0044](assets/ns-0044) show a single NAVSIM observation from the [OpenScene dataset](https://huggingface.co/datasets/OpenDriveLab/OpenScene), based on [nuPlan](https://www.nuscenes.org/nuplan). Credit goes to the OpenScene Contributors and the nuPlan dataset creators. The [OpenScene licence notice](https://github.com/OpenDriveLab/OpenScene#license-and-citation), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) and [nuPlan non-commercial terms](https://www.nuscenes.org/terms-of-use) apply to these images. The camera files have been renamed and are otherwise unchanged. The README displays them at a reduced size.
+The [NS-0279 camera example](assets/ns-0279) contains 12 original JPEGs from the [OpenScene dataset](https://huggingface.co/datasets/OpenDriveLab/OpenScene), based on [nuPlan](https://www.nuscenes.org/nuplan), and one PNG adapted from the current front view. Credit goes to OpenScene Contributors and the nuPlan dataset creators. The camera images and the adapted frame are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) and the [nuPlan non-commercial terms](https://www.nuscenes.org/terms-of-use). See the [OpenScene licence notice](https://github.com/OpenDriveLab/OpenScene#license-and-citation).
 
-The three views are ordered from the oldest frame (1) to the decision frame (4) at 2 Hz. Both runs used the same images and produced identical visual input tensor hashes. The command differed. Only the trajectories from the CSV files are used in the correction training example.
+Each view is numbered from the oldest frame (1) to the decision frame (4). The files have been renamed. The clean JPEGs retain their original contents. The adapted frame, `front-4-attack.png`, is the saved EDPA-Drive transfer input with a coloured mosaic patch. It was used in the recorded inference run. The other 11 frames were identical in both runs. The trajectory plots use the four prediction points per condition in the NAVSIM CSV. The training example reads predictions only.
 
 ## Datasets
 
