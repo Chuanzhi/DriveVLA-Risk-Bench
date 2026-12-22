@@ -1,12 +1,12 @@
 # DriveVLA-Risk-Bench · 3K paired predictions
 
-**[Explore the interactive demo](https://chuanzhi.github.io/SafeDriveVLA-Bench/index.html?case=02&lang=en)** to compare clean and perturbed inputs and trajectories side by side. Switch between seven models and eight perturbations, or watch the closed-loop driving videos.
+**[Explore the interactive demo](https://chuanzhi.github.io/DriveVLA-Risk-Bench/index.html?case=02&lang=en)** to compare clean and perturbed inputs and trajectories side by side. Switch between seven models and eight perturbations, or watch the closed-loop driving videos.
 
-[Road scenes](https://chuanzhi.github.io/SafeDriveVLA-Bench/index.html?case=02&lang=en#road) · [Evaluation protocol](https://chuanzhi.github.io/SafeDriveVLA-Bench/index.html?case=00&lang=en#protocol) · [Original server](http://134.175.138.120/index.html?lang=en) · [Website source](docs/)
+[Road scenes](https://chuanzhi.github.io/DriveVLA-Risk-Bench/index.html?case=02&lang=en#road) · [Evaluation protocol](https://chuanzhi.github.io/DriveVLA-Risk-Bench/index.html?case=00&lang=en#protocol) · [Original server](http://134.175.138.120/index.html?lang=en) · [Website source](docs/)
 
 **v0.1.0 · 3,000 paired predictions · 3 datasets · 5 models · 8 perturbation conditions**
 
-[Download the versioned ZIP](https://github.com/Chuanzhi/SafeDriveVLA-Bench/archive/refs/tags/v0.1.0.zip) · [Sources and attribution](SOURCES.md) · [Verify the data](#verification)
+[Download the versioned ZIP](https://github.com/Chuanzhi/DriveVLA-Risk-Bench/archive/refs/tags/v0.1.0.zip) · [Sources and attribution](SOURCES.md) · [Verify the data](#verification)
 
 This is a collection of examples where a model changed its predicted endpoint. It covers 3,000 source observations from the project's training pool. The release unit is one observation, one model and one perturbation with its matched clean prediction. Neither a changed endpoint nor a larger displacement establishes degraded safety.
 
@@ -53,11 +53,11 @@ You can use the paired predictions to train a small correction module downstream
 
 ### Train a trajectory corrector on NAVSIM
 
-[View the PyTorch example](examples/train_recovery.py). To run it on a CPU, download the [current repository](https://github.com/Chuanzhi/SafeDriveVLA-Bench/archive/refs/heads/main.zip) or clone it as shown below. The v0.1.0 archive predates this example.
+[View the PyTorch example](examples/train_recovery.py). To run it on a CPU, download the [current repository](https://github.com/Chuanzhi/DriveVLA-Risk-Bench/archive/refs/heads/main.zip) or clone it as shown below. The v0.1.0 archive predates this example.
 
 ```bash
-git clone https://github.com/Chuanzhi/SafeDriveVLA-Bench.git
-cd SafeDriveVLA-Bench
+git clone https://github.com/Chuanzhi/DriveVLA-Risk-Bench.git
+cd DriveVLA-Risk-Bench
 python3 -m pip install torch
 python3 examples/train_recovery.py
 ```
