@@ -1,6 +1,8 @@
 # DriveVLA-Risk-Bench · 3K paired predictions
 
-**[Explore the interactive demo](http://134.175.138.120/index.html?lang=en)** to compare clean and perturbed inputs and trajectories side by side. Switch between seven models and eight perturbations, or watch the closed-loop driving videos.
+**[Explore the interactive demo](https://chuanzhi.github.io/SafeDriveVLA-Bench/index.html?case=02&lang=en)** to compare clean and perturbed inputs and trajectories side by side. Switch between seven models and eight perturbations, or watch the closed-loop driving videos.
+
+[Road scenes](https://chuanzhi.github.io/SafeDriveVLA-Bench/index.html?case=02&lang=en#road) · [Evaluation protocol](https://chuanzhi.github.io/SafeDriveVLA-Bench/index.html?case=00&lang=en#protocol) · [Original server](http://134.175.138.120/index.html?lang=en) · [Website source](docs/)
 
 **v0.1.0 · 3,000 paired predictions · 3 datasets · 5 models · 8 perturbation conditions**
 
